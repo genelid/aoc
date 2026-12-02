@@ -1,4 +1,4 @@
-// Simple version
+// Simple version with hardcoded lookup table
 console.time()
 const fs = require('fs')
 
